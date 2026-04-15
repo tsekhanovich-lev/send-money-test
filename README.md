@@ -19,5 +19,5 @@
 
 ## Структура
 - docs/checklist.md
-- docs/test-cases.md
+- docs/testcases.md
 - docs/questions.md
